@@ -1,0 +1,111 @@
+/* BASIC STYLING */
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f5f6fa;
+    margin: 0;
+    padding: 30px;
+    color: #333;
+}
+
+/* TITLE */
+.title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* TABLE WRAPPER */
+.table-wrapper {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* TABLE DESIGN */
+.request-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.request-table th {
+    background: #ff7f50;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-size: 15px;
+}
+
+.request-table td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.request-table tr:hover {
+    background: #fff1f1;
+}
+
+/* PET IMAGE */
+.pet-img {
+    width: 70px;
+    height: 70px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* STATUS BADGES */
+.status {
+    padding: 6px 12px;
+    font-size: 13px;
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+/* different status colors */
+.status.pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.status.approved {
+    background: #d4edda;
+    color: #155724;
+}
+
+.status.rejected {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* BUTTONS */
+.actions {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #ff7f50;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 5px;
+    transition: background .3s;
+    font-weight: 500;
+}
+
+.btn:hover {
+    background: #ff7f50;
+}
+
+.logout {
+    background: #333;
+}
+
+.logout:hover {
+    background: black;
+}

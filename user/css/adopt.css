@@ -1,0 +1,76 @@
+/* GLOBAL */
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f7f8fc;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 450px;
+    margin: 60px auto;
+    padding: 0 15px;
+}
+
+.title {
+    text-align: center;
+    font-size: 30px;
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+/* CARD */
+.form-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+/* LABEL */
+form label {
+    font-weight: 600;
+    font-size: 15px;
+    color: #444;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* TEXTAREA */
+textarea {
+    width: 100%;
+    height: 130px;
+    padding: 12px;
+    font-size: 15px;
+    border: 1.5px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    resize: none;
+    transition: .2s;
+    font-family: "Poppins", sans-serif;
+}
+
+textarea:focus {
+    border-color: #ff7f50;
+    box-shadow: 0 0 0 2px rgba(255,107,107,0.25);
+}
+
+/* BUTTON */
+.submit-btn {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px 0;
+    background: #ff7f50;
+    color: #fff;
+    font-weight: 600;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.submit-btn:hover {
+    background: #ff7f50;
+}
